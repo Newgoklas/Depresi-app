@@ -105,7 +105,6 @@ label {
 # HEADER
 # ======================
 st.markdown('<p class="title">🧠 Depression Risk </p>', unsafe_allow_html=True)
-st.markdown('<p class="subtitle">AI-based mental health prediction system</p>', unsafe_allow_html=True)
 
 st.divider()
 
